@@ -1,0 +1,326 @@
+﻿order_id,customer_name,email,phone,city,product,order_date,amount
+1118,  KARI   HANSEN ,KARI.HANSEN@EXAMPLE.COM,+47 893 70 304, Tromsø ,USB-C cable,06.04.2026,"499,90"
+1042,MAJA NILSEN,maja.nilsen@gmial.com,004766619028,Ålesund,Keyboard,2026-04-12,"199,90"
+1115,  Henrik   Karlsen ,henrik.karlsen@example.com,,ålesund,Headphones,07.08.2026,249.90
+1053,Nora Larsen,nora.larsen@example.com,516-64-429,Trondheim,USB-C cable,10.10.2026,"199,00"
+1251,  Magnus   Larsen ,magnus.larsen@example.com,004763029550,TRONDHEIM,Keyboard,04-24-2026,1299.90
+1253,  Lars   Andersen ,,004779296984,Stavanger,Notebook,05-31-2026,"499,00"
+1221,"Jensen, Henrik",henrik.jensen@example.com,92441222,Trondheim,USB-C cable,,350 kr
+1095,  Maja   Karlsen ,,+47 616 90 137,ålesund,Headphones,11-18-2026,"349,00"
+1259,Anders Jensen,anders.jensen@example.com,004751340374,Stavanger,Headphones,2026-03-05,349.90
+1276,ANDERS PEDERSEN,  ANDERS.PEDERSEN@Example.com ,+47 738 30 257,MOLDE,USB-C cable,07-16-2026,NOK 499.90
+1010,LARS KRISTIANSEN,,41307062, Oslo ,Keyboard,02-27-2026,"349,50"
+1162,Sofie Hansen,sofie.hansen@example.com,+4796308933,OSLO,Laptop stand,08 Feb 2026,NOK 2499.90
+1161,  Emma   Kristiansen ,emma.kristiansen.example.com,+4788557151,Bergen,Notebook,11-25-2026,1299.50
+1213,  Nora   Nilsen ,nora.nilsen@example.com,+47 450 21 788,trondheim,Keyboard,31.10.2026,899 kr
+1012,Henrik Johansen,henrik.johansen@example.com,+4756636664,Oslo,Webcam,26/04/2026,199.50
+1274,"Nilsen, Thea",thea.nilsen@gmial.com,431-20-586,Tromsø,Headphones,21 Nov 2026,
+1069,Magnus Andersen,  MAGNUS.ANDERSEN@Example.com ,004753369226,trondheim,Laptop stand,16 Jul 2026,NOK 2499.50
+1112,  Maja   Olsen ,,+4794458687,oslo,Desk lamp,2026/03/11,199.90
+1038,LARS NILSEN,lars.nilsen@example.com,885-98-989,Stavanger,Webcam,,"2499,50"
+1226,erik nilsen,erik.nilsen@gmial.com,793-26-912, Ålesund ,Webcam,02-21-2026,NOK 349.50
+1260,"Johansen, Ola",  OLA.JOHANSEN@Example.com ,+4767969334,Tromsø,Desk lamp,2026-08-16,499 kr
+1182,  Sofie   Olsen ,sofie.olsen@example.com,770-38-072,TROMSØ,USB-C cable,23 Mar 2026,NOK 349.90
+1155,  Maja   Nilsen ,maja.nilsen@example.com,773-02-506,MOLDE,Desk lamp,2026/09/11,"199,50"
+1007,THEA HANSEN,thea.hansen@example.com,97787638, Molde ,Headphones,02-26-2026,NOK 249.90
+1198,KARI PEDERSEN,kari.pedersen@example.com,64666647,Stavanger,Laptop stand,03/06/2026,"249,50"
+1029,erik andersen,erik.andersen@example.com,+4774032415, Bergen ,Webcam,08/06/2026,1300 kr
+1021,THEA JENSEN,THEA.JENSEN@EXAMPLE.COM,40524999,Oslo,USB-C cable,2026/10/11,350 kr
+1006,"Andersen, Nora",  NORA.ANDERSEN@Example.com ,004749370432,molde,USB-C cable,07/05/2026,1299.90
+1128,jonas olsen,jonas.olsen.example.com,004794591574, Molde ,Desk lamp,2026-06-17,NOK 899.90
+1152,magnus larsen,magnus.larsen.example.com,56610251, Oslo ,Headphones,2026-08-24,349.00
+1158,  Emma   Hansen ,emma.hansen@example.com,+4754214178,MOLDE,Headphones,08.04.2026,NOK 1299.00
+1201,Emma Hansen,  EMMA.HANSEN@Example.com ,92600034,Stavanger,Desk lamp,03/05/2026,NOK 499.50
+1017,Maja Kristiansen,maja.kristiansen@example.com,+47 503 88 239,Oslo,Headphones,2026/04/08,NOK 349.00
+1084,"Pedersen, Erik",erik.pedersen@example.com,94476914,molde,Keyboard,08 Mar 2026,899.00
+1225,Thea Olsen,,+4762867952,Ålesund,Keyboard,01.04.2026,2500 kr
+1248,  Henrik   Andersen ,henrik.andersen@example.com,,tromsø,Headphones,09-24-2026,2499.90
+1185,sara karlsen,sara.karlsen@gmial.com,+4779605528,TRONDHEIM,Headphones,02-13-2026,"1 299,00"
+1200,"Johansen, Emma",  EMMA.JOHANSEN@Example.com ,56654207,ålesund,USB-C cable,2026/10/11,"899,90"
+1237,"Hansen, Sara",sara.hansen.example.com,736-95-459,BERGEN,USB-C cable,20/10/2026,899.90
+1081,ingrid johansen,ingrid.johansen@example.com,,Trondheim,Webcam,16.08.2026,NOK 199.00
+1222,OLA KRISTIANSEN,ola.kristiansen@example.com,+4775529599,Trondheim,Keyboard,2026-07-03,"2499,90"
+1291,  Henrik   Olsen ,henrik.olsen@example.com,+47 758 00 415,TROMSØ,Desk lamp,23.04.2026,249.90
+1005,  Magnus   Hansen ,  MAGNUS.HANSEN@Example.com ,004755371155,tromsø,USB-C cable,17 Jan 2026,"2 499,50"
+1018,KARI OLSEN,kari.olsen@example.com,004744598388,Bergen,Headphones,,NOK 199.90
+1015,  Sofie   Kristiansen ,  SOFIE.KRISTIANSEN@Example.com ,494-07-474,Ålesund,Laptop stand,2026/08/05,249.50
+1062,"Hansen, Emma",emma.hansen@example.com,+4758981002,Molde,Notebook,2026/06/02,"2 499,90"
+1272,Anders Kristiansen,anders.kristiansen@gmial.com,88094108,trondheim,Keyboard,06.07.2026,1300 kr
+1239,  Henrik   Hansen ,henrik.hansen@gmial.com,004792784519,Stavanger,Keyboard,2026-11-16,NOK 899.90
+1228,OLA OLSEN,ola.olsen@example.com,804-25-619,bergen,Webcam,12.06.2026,"2499,90"
+1170,Maja Nilsen,maja.nilsen@gmial.com,+4745750834, Tromsø ,Desk lamp,2026-11-13,
+1287,SOFIE JENSEN,sofie.jensen@example.com,69900817,Bergen,Headphones,,"199,50"
+1026,LARS ANDERSEN,lars.andersen@example.com,95065264,ålesund,Desk lamp,27 Apr 2026,NOK 249.00
+1238,maja nilsen,maja.nilsen@example.com,53550573, Oslo ,Headphones,18.11.2026,NOK 249.90
+1091,Sofie Pedersen,sofie.pedersen@example.com,44836904,ålesund,Headphones,23 Jul 2026,"2 499,90"
+1057,  Sara   Andersen ,sara.andersen@example.com,521-79-530,trondheim,Webcam,27/10/2026,"499,90"
+1232,SARA KRISTIANSEN,SARA.KRISTIANSEN@EXAMPLE.COM,87278506,oslo,USB-C cable,16 Jan 2026,NOK 499.90
+1234,henrik larsen,henrik.larsen@example.com,46508680, Trondheim ,Notebook,14.01.2026,NOK 249.00
+1063,"Pedersen, Henrik",henrik.pedersen@example.com,983-57-981,oslo,Webcam,07 Apr 2026,"1299,00"
+1113,thea larsen,  THEA.LARSEN@Example.com ,592-00-577, Molde ,Notebook,02/07/2026,"2 499,00"
+1040,Sofie Hansen,sofie.hansen@example.com,+4763485441,Ålesund,Headphones,25/04/2026,1299.00
+1188,"Jensen, Jonas",jonas.jensen@example.com,004759372336,Stavanger,Headphones,03-28-2026,2500 kr
+1125,  Thea   Karlsen ,thea.karlsen@example.com,+47 679 56 665,MOLDE,Keyboard,13 Nov 2026,1299.00
+1171,Emma Kristiansen,emma.kristiansen.example.com,004764153654, Stavanger ,Laptop stand,,199.00
+1172,Anders Karlsen,  ANDERS.KARLSEN@Example.com ,92642791,Tromsø,USB-C cable,16/06/2026,"2499,50"
+1270,  Thea   Karlsen ,thea.karlsen@example.com,70071387, Oslo ,Notebook,,2499.50
+1003,Magnus Karlsen,,+47 994 21 660,OSLO,Keyboard,05.07.2026,899 kr
+1146,LARS KARLSEN,lars.karlsen@example.com,+47 548 20 941,Molde,Notebook,23/04/2026,NOK 249.50
+1266,KARI OLSEN,KARI.OLSEN@EXAMPLE.COM,004786719169, Tromsø ,USB-C cable,31.01.2026,"2499,00"
+1079,Nora Hansen,nora.hansen.example.com,, Tromsø ,Headphones,2026-05-02,900 kr
+1031,"Johansen, Maja",maja.johansen@example.com,+4759044583,tromsø,USB-C cable,21/09/2026,
+1061,  Sofie   Andersen ,sofie.andersen@example.com,004767883084,STAVANGER,Keyboard,05 Sep 2026,NOK 499.00
+1216,Sofie Hansen,sofie.hansen@example.com,004785445007,Tromsø,USB-C cable,2026-06-03,"349,00"
+1032,"Kristiansen, Jonas",  JONAS.KRISTIANSEN@Example.com ,810-21-901,MOLDE,USB-C cable,2026-02-07,499.50
+1266,Kari Olsen,kari.olsen@example.com,004786719169, Tromsø ,USB-C cable,31.01.2026,"2499,00"
+1106,sara hansen,  SARA.HANSEN@Example.com ,+47 678 43 260,Bergen,Desk lamp,28.01.2026,"499,90"
+1249,HENRIK JOHANSEN,HENRIK.JOHANSEN@EXAMPLE.COM,+47 625 67 613,BERGEN,Headphones,2026-05-22,NOK 1299.50
+1032,"Kristiansen, Jonas",  JONAS.KRISTIANSEN@Example.com ,810-21-901,MOLDE,USB-C cable,2026-02-07,499.50
+1217,  Kari   Hansen ,kari.hansen@example.com,44138548,Stavanger,Desk lamp,2026-04-24,
+1191,emma karlsen,  EMMA.KARLSEN@Example.com ,004776156145,Tromsø,USB-C cable,28 Mar 2026,350 kr
+1127,THEA PEDERSEN,thea.pedersen@example.com,+4774559731,Bergen,Laptop stand,15 Oct 2026,"199,50"
+1151,"Pedersen, Nora",nora.pedersen@gmial.com,47961337,Ålesund,Desk lamp,2026/04/02,"899,50"
+1165,Erik Larsen,erik.larsen@gmial.com,004760130957,Molde,Webcam,,"1 299,90"
+1279,Kari Hansen,  KARI.HANSEN@Example.com ,+4765559774,trondheim,USB-C cable,16.03.2026,NOK 199.90
+1100,EMMA JENSEN,emma.jensen@example.com,004765278520, Oslo ,Headphones,26.11.2026,"2499,50"
+1187,  Henrik   Olsen ,henrik.olsen@example.com,530-94-851,MOLDE,Laptop stand,16/07/2026,900 kr
+1173,Nora Andersen,nora.andersen.example.com,+47 602 08 577,Molde,Desk lamp,18/05/2026,"499,00"
+1183,Sara Larsen,sara.larsen@example.com,70170468,Stavanger,Keyboard,31/10/2026,"499,50"
+1148,"Jensen, Magnus",magnus.jensen@example.com,696-51-417,Ålesund,Notebook,01 Mar 2026,1299.00
+1033,"Nilsen, Thea",thea.nilsen@example.com,54686180,MOLDE,Keyboard,2026/04/01,NOK 2499.90
+1121,  Nora   Karlsen ,nora.karlsen@example.com,004799340774, Molde ,Keyboard,14/02/2026,199.50
+1131,Magnus Karlsen,magnus.karlsen@example.com,+47 856 60 779,stavanger,Keyboard,2026/11/09,NOK 199.00
+1134,"Karlsen, Maja",maja.karlsen@example.com,004778764388, Ålesund ,USB-C cable,27/04/2026,1299.00
+1195,OLA JOHANSEN,ola.johansen@example.com,,MOLDE,Webcam,24.08.2026,199 kr
+1024,sara pedersen,sara.pedersen@example.com,540-97-997,STAVANGER,USB-C cable,08/05/2026,1299.00
+1077,JONAS JOHANSEN,jonas.johansen@example.com,96910543,oslo,USB-C cable,08-21-2026,NOK 199.90
+1074,HENRIK HANSEN,henrik.hansen@example.com,815-77-086,tromsø,Webcam,15/10/2026,349.90
+1118,  Kari   Hansen ,kari.hansen@example.com,+47 893 70 304, Tromsø ,USB-C cable,06.04.2026,"499,90"
+1233,  Emma   Andersen ,emma.andersen@example.com,+4759958219,oslo,Laptop stand,02.05.2026,NOK 199.00
+1136,sofie nilsen,sofie.nilsen@example.com,+47 610 55 580, Stavanger ,USB-C cable,30.03.2026,"499,90"
+1074,HENRIK HANSEN,henrik.hansen@example.com,815-77-086,tromsø,Webcam,15/10/2026,349.90
+1071,EMMA KRISTIANSEN,emma.kristiansen@gmial.com,422-39-055,BERGEN,USB-C cable,24.10.2026,350 kr
+1199,MAJA OLSEN,maja.olsen@gmial.com,67629383, Stavanger ,Desk lamp,12.11.2026,"1299,50"
+1036,Ingrid Nilsen,  INGRID.NILSEN@Example.com ,004762205074,Tromsø,Keyboard,2026/10/05,499.50
+1186,INGRID OLSEN,ingrid.olsen@example.com,+4772659885,bergen,Keyboard,2026-11-22,899.90
+1119,  Jonas   Johansen ,jonas.johansen@example.com,+47 491 08 579,tromsø,Webcam,2026/02/07,499 kr
+1129,Henrik Larsen,  HENRIK.LARSEN@Example.com ,544-38-097,Trondheim,Laptop stand,26 Oct 2026,349 kr
+1297,"Karlsen, Maja",  MAJA.KARLSEN@Example.com ,45501161,Tromsø,Laptop stand,2026-05-24,NOK 2499.00
+1236,Thea Jensen,thea.jensen@example.com,677-82-173, Stavanger ,Headphones,29 Oct 2026,"249,90"
+1255,  Lars   Olsen ,  LARS.OLSEN@Example.com ,+4761032862,STAVANGER,Notebook,2026-11-21,"199,00"
+1192,magnus olsen,magnus.olsen@example.com,870-71-937,MOLDE,Headphones,09 Mar 2026,249.00
+1163,"Karlsen, Maja",maja.karlsen@example.com,,stavanger,Headphones,2026-09-07,"199,00"
+1198,KARI PEDERSEN,kari.pedersen@example.com,64666647,Stavanger,Laptop stand,03/06/2026,"249,50"
+1116,KARI NILSEN,kari.nilsen@example.com,004764381397, Tromsø ,Laptop stand,20/09/2026,2500 kr
+1050,  Maja   Kristiansen ,maja.kristiansen@example.com,46884540, Trondheim ,Laptop stand,07 Jan 2026,NOK 899.50
+1280,"Pedersen, Ola",ola.pedersen@example.com,004794628374,MOLDE,Headphones,20.08.2026,199.90
+1235,  Ingrid   Olsen ,,+47 648 98 765,bergen,Headphones,2026-07-15,349 kr
+1299,nora kristiansen,nora.kristiansen@example.com,004773629806,TROMSØ,Keyboard,19 Sep 2026,NOK 199.50
+1154,jonas karlsen,  JONAS.KARLSEN@Example.com ,004761401264, Bergen ,Desk lamp,10-23-2026,"899,90"
+1168,MAJA JENSEN,maja.jensen@example.com,62262012,stavanger,Laptop stand,16/07/2026,2500 kr
+1250,  Ingrid   Pedersen ,ingrid.pedersen@example.com,856-84-745, Molde ,Webcam,,NOK 1299.00
+1140,ERIK KRISTIANSEN,erik.kristiansen@example.com,467-47-454,MOLDE,Keyboard,12.03.2026,199.90
+1256,Maja Nilsen,,+47 670 71 278,oslo,Keyboard,08/08/2026,
+1083,ingrid nilsen,ingrid.nilsen@example.com,+4788963466, Tromsø ,Laptop stand,2026-02-18,349.50
+1204,Anders Johansen,  ANDERS.JOHANSEN@Example.com ,60815122,Molde,Headphones,12/08/2026,"1299,00"
+1046,Erik Andersen,  ERIK.ANDERSEN@Example.com ,004777298504,ÅLESUND,Webcam,06 Jan 2026,899.00
+1004,Nora Pedersen,nora.pedersen@example.com,+4763841813, Bergen ,Notebook,04-18-2026,1300 kr
+1159,  Maja   Pedersen ,maja.pedersen@example.com,606-97-869,ålesund,USB-C cable,14 May 2026,"349,90"
+1292,"Jensen, Sofie",sofie.jensen@example.com,49487439,TRONDHEIM,Webcam,05.03.2026,NOK 199.00
+1224,Jonas Kristiansen,jonas.kristiansen@gmial.com,+4776381366,Oslo,Notebook,,"249,50"
+1271,"Karlsen, Thea",  THEA.KARLSEN@Example.com ,+47 815 44 826,Trondheim,Keyboard,23 Nov 2026,NOK 349.90
+1265,ANDERS ANDERSEN,anders.andersen@gmial.com,989-53-495, Trondheim ,Webcam,17 Feb 2026,"349,50"
+1138,magnus pedersen,magnus.pedersen@example.com,918-79-468,tromsø,Webcam,16/03/2026,349 kr
+1051,maja hansen,maja.hansen@gmial.com,004750182227, Ålesund ,Headphones,03-18-2026,NOK 2499.90
+1002,jonas pedersen,jonas.pedersen@example.com,46859215, Tromsø ,Headphones,17 Feb 2026,499 kr
+1286,Henrik Larsen,henrik.larsen@example.com,83101631,molde,Headphones,2026-11-11,899 kr
+1126,  Erik   Hansen ,  ERIK.HANSEN@Example.com ,+47 506 08 599,ålesund,Webcam,14.08.2026,"499,50"
+1044,  Nora   Jensen ,nora.jensen@example.com,004783651458,trondheim,Keyboard,2026-05-19,"899,90"
+1014,Maja Nilsen,maja.nilsen@example.com,63776507, Oslo ,Webcam,2026-08-05,"499,50"
+1284,henrik karlsen,henrik.karlsen@example.com,004776920624,Oslo,USB-C cable,2026/07/03,200 kr
+1296,jonas larsen,jonas.larsen@gmial.com,877-94-874, Molde ,Desk lamp,25 Nov 2026,"499,50"
+1160,"Olsen, Erik",erik.olsen@example.com,+4741088499,TRONDHEIM,Notebook,14/05/2026,900 kr
+1098,henrik jensen,henrik.jensen@example.com,+47 750 81 026,Tromsø,Laptop stand,09.11.2026,249.50
+1294,KARI ANDERSEN,kari.andersen@example.com,+47 850 76 034,TRONDHEIM,Webcam,2026-02-04,349.00
+1020,KARI JOHANSEN,kari.johansen@example.com,+4776080034,trondheim,USB-C cable,04-20-2026,NOK 899.50
+1177,  Maja   Andersen ,maja.andersen@example.com,004756241765,Molde,Notebook,10 May 2026,1299 kr
+1056,"Andersen, Anders",anders.andersen@example.com,,ålesund,Headphones,16/02/2026,"249,90"
+1273,  Erik   Johansen ,erik.johansen@gmial.com,+4743072116, Oslo ,USB-C cable,26/03/2026,499.00
+1016,SARA LARSEN,sara.larsen@example.com,+4751160949,Molde,Notebook,28 Jul 2026,NOK 499.50
+1119,  Jonas   Johansen ,jonas.johansen@example.com,+47 491 08 579,tromsø,Webcam,2026/02/07,499 kr
+1111,lars larsen,lars.larsen@gmial.com,+47 891 86 839,ÅLESUND,Keyboard,18 Nov 2026,"199,90"
+1120,"Olsen, Magnus",  MAGNUS.OLSEN@Example.com ,+4787768700, Bergen ,Laptop stand,11-23-2026,NOK 249.50
+1037,"Andersen, Lars",lars.andersen@example.com,004790564859, Bergen ,USB-C cable,19 Jul 2026,
+1023,SOFIE NILSEN,sofie.nilsen@example.com,004777641822,STAVANGER,Notebook,05.01.2026,199.00
+1206,Thea Hansen,  THEA.HANSEN@Example.com ,62482209, Molde ,Headphones,08 Aug 2026,"349,90"
+1099,"Nilsen, Sofie",sofie.nilsen@example.com,004759068780,TROMSØ,Desk lamp,10 May 2026,1299.90
+1164,THEA OLSEN,  THEA.OLSEN@Example.com ,+47 471 81 750, Trondheim ,Laptop stand,19 Feb 2026,"899,00"
+1013,  Magnus   Pedersen ,  MAGNUS.PEDERSEN@Example.com ,004744755156, Stavanger ,USB-C cable,21 Sep 2026,249.50
+1157,  Kari   Jensen ,kari.jensen@example.com,88626056,Bergen,Webcam,08/04/2026,200 kr
+1140,ERIK KRISTIANSEN,erik.kristiansen@example.com,467-47-454,MOLDE,Keyboard,12.03.2026,199.90
+1086,"Larsen, Anders",anders.larsen@example.com,94171709,stavanger,Laptop stand,08.08.2026,2500 kr
+1102,SARA KARLSEN,sara.karlsen.example.com,004748794552,ÅLESUND,Webcam,02 Nov 2026,"499,00"
+1130,  Erik   Pedersen ,,+47 912 61 559,stavanger,Laptop stand,26 Jul 2026,349 kr
+1054,KARI LARSEN,kari.larsen@example.com,+4757753960,TRONDHEIM,Laptop stand,17.11.2026,NOK 899.90
+1230,erik nilsen,erik.nilsen@example.com,511-62-783,Ålesund,Webcam,31/07/2026,499.50
+1041,ANDERS LARSEN,anders.larsen@example.com,71207902,ÅLESUND,Desk lamp,2026-05-12,NOK 2499.50
+1114,Lars Jensen,lars.jensen@example.com,+4757899322,stavanger,Desk lamp,12.02.2026,1300 kr
+1268,  Kari   Nilsen ,kari.nilsen.example.com,004784406825,Oslo,Webcam,2026/05/08,"499,50"
+1208,NORA HANSEN,nora.hansen@example.com,+47 771 02 127,Ålesund,Headphones,2026/08/03,249.50
+1277,MAGNUS PEDERSEN,  MAGNUS.PEDERSEN@Example.com ,+47 877 73 079,TROMSØ,Webcam,11/10/2026,1299 kr
+1184,henrik johansen,henrik.johansen@example.com,004757606238,oslo,Desk lamp,2026/09/08,900 kr
+1088,Emma Pedersen,emma.pedersen.example.com,92132555,Tromsø,Desk lamp,18 Oct 2026,"899,00"
+1285,jonas larsen,  JONAS.LARSEN@Example.com ,004784515623,Molde,Keyboard,2026-06-19,350 kr
+1078,"Karlsen, Jonas",,+4754492249,Bergen,Desk lamp,2026-04-30,349.00
+1275,  Erik   Hansen ,erik.hansen@example.com,+4777126390,Tromsø,USB-C cable,10/08/2026,NOK 2499.90
+1179,THEA NILSEN,thea.nilsen@example.com,004747109818,Tromsø,USB-C cable,06 Jan 2026,NOK 199.50
+1180,Erik Jensen,  ERIK.JENSEN@Example.com ,50116321,OSLO,Desk lamp,26 Jun 2026,NOK 199.50
+1143,maja andersen,maja.andersen@example.com,+4788224307,Bergen,Keyboard,06 Apr 2026,NOK 199.90
+1252,HENRIK OLSEN,henrik.olsen@example.com,89722225,bergen,USB-C cable,13.05.2026,1300 kr
+1045,jonas kristiansen,,+4778241962,MOLDE,Desk lamp,09.11.2026,NOK 1299.50
+1263,"Karlsen, Magnus",,+47 848 97 301,TROMSØ,Notebook,10.09.2026,249.00
+1142,  Emma   Karlsen ,emma.karlsen@example.com,804-52-080,Bergen,Notebook,2026-02-24,"349,50"
+1141,Sara Johansen,sara.johansen@example.com,+4783775026, Oslo ,Keyboard,21.10.2026,249.90
+1105,ERIK JENSEN,  ERIK.JENSEN@Example.com ,+4797120786, Ålesund ,Laptop stand,05/03/2026,349 kr
+1203,"Nilsen, Thea",thea.nilsen@example.com,68425652,Trondheim,Headphones,25/07/2026,"199,90"
+1101,Lars Kristiansen,  LARS.KRISTIANSEN@Example.com ,004752885253,Ålesund,Keyboard,04-26-2026,249 kr
+1174,anders karlsen,,004753123019,molde,Notebook,08-23-2026,199 kr
+1070,MAGNUS HANSEN,magnus.hansen@example.com,+4780695250,stavanger,Webcam,12/09/2026,2499.50
+1156,  Emma   Olsen ,emma.olsen@example.com,+4794074722,MOLDE,Desk lamp,2026-08-26,200 kr
+1283,Sofie Andersen,sofie.andersen@example.com,+4748728617,OSLO,Desk lamp,03-24-2026,900 kr
+1144,  Lars   Johansen ,lars.johansen@example.com,+47 668 99 463,MOLDE,Notebook,18.02.2026,NOK 249.00
+1290,Kari Karlsen,  KARI.KARLSEN@Example.com ,004743054584,oslo,Keyboard,07 Feb 2026,349.90
+1137,  Emma   Andersen ,emma.andersen@example.com,+47 873 05 101,Trondheim,Headphones,17 Apr 2026,"1 299,90"
+1282,THEA KARLSEN,  THEA.KARLSEN@Example.com ,76682720,BERGEN,Webcam,05 Nov 2026,250 kr
+1064,Henrik Hansen,henrik.hansen@example.com,004748472243,Molde,Webcam,15/09/2026,900 kr
+1149,  Sofie   Kristiansen ,  SOFIE.KRISTIANSEN@Example.com ,,Bergen,Laptop stand,07.06.2026,NOK 1299.00
+1166,"Nilsen, Magnus",magnus.nilsen@example.com,004783278992,molde,Laptop stand,19.06.2026,NOK 899.00
+1247,HENRIK OLSEN,  HENRIK.OLSEN@Example.com ,+47 834 44 369,tromsø,Notebook,30.03.2026,"899,00"
+1039,magnus kristiansen,  MAGNUS.KRISTIANSEN@Example.com ,521-95-628, Trondheim ,Desk lamp,26 Jan 2026,
+1027,lars hansen,,+47 477 40 453,tromsø,Notebook,05-14-2026,NOK 249.90
+1298,"Karlsen, Ingrid",ingrid.karlsen@example.com,+4754278127, Trondheim ,USB-C cable,01-19-2026,900 kr
+1218,Kari Larsen,kari.larsen@example.com,+47 833 51 446,Oslo,Notebook,08-16-2026,"2 499,00"
+1080,"Karlsen, Sofie",,004747318490, Trondheim ,Webcam,2026-08-20,"899,00"
+1176,Jonas Karlsen,jonas.karlsen@example.com,+4776616548,molde,Keyboard,03 Apr 2026,"1299,90"
+1052,  Ingrid   Kristiansen ,ingrid.kristiansen@example.com,004769710503,Tromsø,Keyboard,02/06/2026,2499.90
+1167,"Hansen, Maja",maja.hansen.example.com,520-36-276,oslo,USB-C cable,2026/06/11,"199,00"
+1096,Henrik Hansen,henrik.hansen@example.com,43817826,Stavanger,Headphones,2026/07/08,2499.50
+1211,Ingrid Hansen,ingrid.hansen@example.com,, Tromsø ,Keyboard,05.10.2026,NOK 349.90
+1209,Nora Larsen,nora.larsen@example.com,+47 939 78 210,Trondheim,Headphones,22.09.2026,NOK 199.50
+1030,INGRID JENSEN,ingrid.jensen@example.com,+47 959 50 349, Molde ,Notebook,2026/01/01,"349,50"
+1254,SOFIE ANDERSEN,sofie.andersen@example.com,004767723158,MOLDE,Desk lamp,28/01/2026,"2 499,00"
+1231,Thea Hansen,,597-90-982,Bergen,Headphones,2026-01-11,NOK 349.50
+1215,emma johansen,emma.johansen@example.com,46068043,bergen,USB-C cable,22/03/2026,"2 499,90"
+1242,Emma Andersen,emma.andersen@example.com,+47 965 62 475, Tromsø ,Keyboard,09.09.2026,NOK 2499.90
+1190,"Larsen, Thea",thea.larsen@example.com,+4754084685,ÅLESUND,Keyboard,2026-10-29,NOK 1299.50
+1181,  Henrik   Pedersen ,henrik.pedersen@example.com,71954726,oslo,Webcam,19/02/2026,"499,90"
+1001,"Karlsen, Sofie",sofie.karlsen@example.com,+47 417 80 798,Ålesund,Keyboard,15 Oct 2026,"249,90"
+1048,EMMA ANDERSEN,emma.andersen@example.com,+4756871415,BERGEN,Webcam,04-29-2026,NOK 199.90
+1227,  Thea   Pedersen ,thea.pedersen@example.com,+4754981195,Bergen,Webcam,29 Oct 2026,NOK 2499.00
+1104,  Thea   Andersen ,thea.andersen@example.com,004792219020,bergen,Laptop stand,15.07.2026,899.90
+1139,"Jensen, Sara",sara.jensen@example.com,86719265,Tromsø,USB-C cable,2026-05-20,249 kr
+1153,Kari Karlsen,  KARI.KARLSEN@Example.com ,,MOLDE,Headphones,2026-08-17,900 kr
+1072,magnus olsen,magnus.olsen@example.com,57244970,BERGEN,Keyboard,04 Sep 2026,NOK 2499.50
+1021,Thea Jensen,thea.jensen@example.com,40524999,Oslo,USB-C cable,2026/10/11,350 kr
+1219,HENRIK HANSEN,henrik.hansen@example.com,656-84-537,Bergen,Headphones,07/08/2026,"249,50"
+1059,  Jonas   Jensen ,jonas.jensen@example.com,004764278601,bergen,Notebook,15 Nov 2026,NOK 2499.50
+1289,thea andersen,thea.andersen@example.com,774-52-397,molde,Laptop stand,2026-02-06,NOK 899.00
+1122,"Kristiansen, Henrik",henrik.kristiansen@example.com,+4785641341,Molde,Keyboard,2026-09-22,349 kr
+1189,  SOFIE   HANSEN ,SOFIE.HANSEN@GMIAL.COM,+4791003013,Trondheim,Notebook,2026-08-14,899.00
+1034,  Lars   Kristiansen ,lars.kristiansen@example.com,811-14-401,molde,Keyboard,16.09.2026,NOK 499.90
+1108,Sofie Nilsen,,004747461623,Molde,Laptop stand,28 May 2026,249.50
+1025,NORA PEDERSEN,  NORA.PEDERSEN@Example.com ,92505068,Molde,Keyboard,30/07/2026,"2 499,90"
+1147,magnus johansen,,75266154,Ålesund,Headphones,08-17-2026,900 kr
+1249,henrik johansen,  HENRIK.JOHANSEN@Example.com ,+47 625 67 613,BERGEN,Headphones,2026-05-22,NOK 1299.50
+1269,magnus olsen,magnus.olsen@example.com,,Bergen,Webcam,09/09/2026,"349,00"
+1194,ingrid larsen,ingrid.larsen@example.com,004768832860,Bergen,Keyboard,19.04.2026,499.50
+1278,"Johansen, Erik",erik.johansen@example.com,910-54-747,Tromsø,Desk lamp,30 Jun 2026,NOK 899.50
+1189,  Sofie   Hansen ,sofie.hansen@gmial.com,+4791003013,Trondheim,Notebook,2026-08-14,899.00
+1244,Sara Karlsen,  SARA.KARLSEN@Example.com ,+47 419 42 678,TROMSØ,Desk lamp,30 Mar 2026,249.00
+1150,OLA JOHANSEN,ola.johansen@example.com,716-80-162, Trondheim ,Notebook,17 Jan 2026,NOK 349.50
+1089,  Ingrid   Andersen ,ingrid.andersen@gmial.com,004754466588,Molde,Webcam,20/09/2026,NOK 199.50
+1097,  Henrik   Karlsen ,henrik.karlsen@example.com,837-44-071,oslo,Webcam,07/04/2026,"349,90"
+1196,KARI PEDERSEN,,+4756803340,Molde,Webcam,12/02/2026,"349,90"
+1202,Ingrid Pedersen,,,TRONDHEIM,Laptop stand,30 Mar 2026,NOK 2499.50
+1123,nora olsen,nora.olsen@example.com,004761653396,TRONDHEIM,Webcam,04-26-2026,"349,90"
+1205,"Hansen, Erik",erik.hansen@example.com,+4750994621,TRONDHEIM,Webcam,12.09.2026,349.90
+1240,thea johansen,thea.johansen@example.com,927-30-496,Stavanger,Notebook,,"2499,90"
+1052,  INGRID   KRISTIANSEN ,INGRID.KRISTIANSEN@EXAMPLE.COM,004769710503,Tromsø,Keyboard,02/06/2026,2499.90
+1109,maja jensen,maja.jensen@example.com,+4778590781, Stavanger ,USB-C cable,2026-05-04,1299 kr
+1281,sara nilsen,sara.nilsen@example.com,,tromsø,USB-C cable,02 Aug 2026,2500 kr
+1178,ERIK JENSEN,erik.jensen@example.com,004779850581,Oslo,Webcam,23 Nov 2026,199 kr
+1105,ERIK JENSEN,  ERIK.JENSEN@Example.com ,+4797120786, Ålesund ,Laptop stand,05/03/2026,349 kr
+1223,"Nilsen, Anders",anders.nilsen@example.com,+47 638 10 535,Stavanger,Webcam,03-30-2026,NOK 249.00
+1094,"Johansen, Jonas",jonas.johansen.example.com,49827705, Bergen ,Notebook,2026/05/12,NOK 249.00
+1240,THEA JOHANSEN,THEA.JOHANSEN@EXAMPLE.COM,927-30-496,Stavanger,Notebook,,"2499,90"
+1133,"Pedersen, Anders",  ANDERS.PEDERSEN@Example.com ,+47 740 45 332,Trondheim,Notebook,2026-09-18,900 kr
+1220,  Ingrid   Jensen ,ingrid.jensen@gmial.com,004772147221,Bergen,Keyboard,,200 kr
+1000,MAJA JOHANSEN,maja.johansen@example.com,004741678443,Oslo,Notebook,,"249,00"
+1066,Jonas Johansen,jonas.johansen@example.com,69123332,oslo,Keyboard,20.02.2026,"2499,90"
+1295,"Larsen, Sara",sara.larsen@example.com,+4761326253,Stavanger,Desk lamp,06 Sep 2026,500 kr
+1047,kari andersen,kari.andersen@example.com,004754871082,stavanger,Notebook,07-27-2026,"1 299,00"
+1060,Thea Larsen,thea.larsen@example.com,87632719,Molde,Webcam,23 Mar 2026,350 kr
+1257,Ola Larsen,ola.larsen@example.com,+4755184434,Oslo,Desk lamp,26 Jun 2026,NOK 349.00
+1019,anders jensen,  ANDERS.JENSEN@Example.com ,+47 612 31 220,molde,Keyboard,2026-05-14,NOK 249.90
+1243,  Maja   Johansen ,maja.johansen@example.com,52612150,STAVANGER,Laptop stand,08-15-2026,NOK 249.50
+1090,ola hansen,  OLA.HANSEN@Example.com ,537-18-603, Tromsø ,USB-C cable,2026/06/04,NOK 249.00
+1049,anders andersen,anders.andersen.example.com,,STAVANGER,Desk lamp,2026-04-10,"349,00"
+1076,ANDERS NILSEN,anders.nilsen@example.com,+47 587 73 043,oslo,Headphones,17.01.2026,1300 kr
+1214,Jonas Johansen,jonas.johansen.example.com,536-03-814, Trondheim ,Laptop stand,11/03/2026,"2 499,90"
+1258,sofie pedersen,sofie.pedersen@example.com,691-02-780,OSLO,USB-C cable,10/03/2026,349.50
+1267,Henrik Kristiansen,  HENRIK.KRISTIANSEN@Example.com ,004747579105,Ålesund,Webcam,30.07.2026,NOK 499.00
+1103,HENRIK KARLSEN,henrik.karlsen@example.com,591-21-189,ÅLESUND,Desk lamp,08-18-2026,"249,90"
+1008,magnus hansen,magnus.hansen@example.com,+47 856 53 046,MOLDE,Notebook,,1300 kr
+1055,sara andersen,sara.andersen@example.com,004769471089, Stavanger ,Notebook,2026-03-05,500 kr
+1067,JONAS JENSEN,jonas.jensen.example.com,676-52-324,STAVANGER,Notebook,17/10/2026,1299 kr
+1197,anders larsen,anders.larsen@example.com,748-59-313,TROMSØ,Notebook,16 Aug 2026,199.00
+1193,maja johansen,maja.johansen@example.com,004767034857,Oslo,Webcam,21.09.2026,NOK 1299.50
+1134,"Karlsen, Maja",maja.karlsen@example.com,004778764388, Ålesund ,USB-C cable,27/04/2026,1299.00
+1035,henrik larsen,  HENRIK.LARSEN@Example.com ,004758427922,OSLO,USB-C cable,14/08/2026,199.90
+1232,SARA KRISTIANSEN,sara.kristiansen@example.com,87278506,oslo,USB-C cable,16 Jan 2026,NOK 499.90
+1175,anders larsen,  ANDERS.LARSEN@Example.com ,721-45-799,STAVANGER,Desk lamp,10 Jun 2026,NOK 249.50
+1289,thea andersen,thea.andersen@example.com,774-52-397,molde,Laptop stand,2026-02-06,NOK 899.00
+1135,  Jonas   Hansen ,jonas.hansen@example.com,004769597597,Molde,Webcam,10/06/2026,"499,00"
+1261,"Karlsen, Anders",anders.karlsen@example.com,87024949,Ålesund,Notebook,12/03/2026,NOK 499.00
+1093,KARI NILSEN,kari.nilsen@example.com,004798419904,Tromsø,Headphones,08.06.2026,"1299,50"
+1073,"Johansen, Lars",lars.johansen@gmial.com,+47 930 61 768, Stavanger ,Keyboard,22.07.2026,"199,50"
+1265,ANDERS ANDERSEN,anders.andersen@gmial.com,989-53-495, Trondheim ,Webcam,17 Feb 2026,"349,50"
+1112,  Maja   Olsen ,,+4794458687,oslo,Desk lamp,2026/03/11,199.90
+1087,  Ola   Olsen ,,98375498,Oslo,USB-C cable,15 Mar 2026,900 kr
+1165,ERIK LARSEN,ERIK.LARSEN@GMIAL.COM,004760130957,Molde,Webcam,,"1 299,90"
+1241,anders karlsen,anders.karlsen@example.com,,molde,Desk lamp,,200 kr
+1229,  Maja   Johansen ,,95140790,trondheim,Keyboard,2026-11-24,"1 299,50"
+1110,"Jensen, Kari",,76512722, Tromsø ,Desk lamp,2026-09-17,2499.90
+1043,Maja Pedersen,maja.pedersen@example.com,44627608,molde,Webcam,17 Sep 2026,"1 299,50"
+1145,Ola Andersen,ola.andersen@example.com,+4783867948,Molde,Webcam,2026-07-04,1299 kr
+1009,sofie olsen,sofie.olsen@example.com,+4774069940,bergen,Keyboard,02-24-2026,NOK 2499.90
+1288,  Magnus   Nilsen ,magnus.nilsen@example.com,+4796080534, Oslo ,Webcam,2026-02-23,"249,90"
+1207,Lars Olsen,  LARS.OLSEN@Example.com ,57120550,Ålesund,USB-C cable,22.02.2026,"899,90"
+1264,kari olsen,kari.olsen@example.com,98662572,Oslo,Laptop stand,21/01/2026,"2 499,50"
+1092,"Johansen, Emma",emma.johansen@example.com,+47 671 81 258, Oslo ,Keyboard,11 Jan 2026,NOK 349.00
+1132,  Ola   Hansen ,ola.hansen@example.com,004742611472,bergen,Headphones,12 Mar 2026,1300 kr
+1085,"Karlsen, Emma",  EMMA.KARLSEN@Example.com ,+4760968090,Ålesund,Desk lamp,30.06.2026,200 kr
+1028,"Andersen, Jonas",jonas.andersen@example.com,+4742978729, Trondheim ,Laptop stand,12.08.2026,199.90
+1075,EMMA KRISTIANSEN,emma.kristiansen@example.com,004747792713,Molde,Webcam,19 Feb 2026,"249,90"
+1135,  JONAS   HANSEN ,JONAS.HANSEN@EXAMPLE.COM,004769597597,Molde,Webcam,10/06/2026,"499,00"
+1020,KARI JOHANSEN,kari.johansen@example.com,+4776080034,trondheim,USB-C cable,04-20-2026,NOK 899.50
+1262,Jonas Pedersen,jonas.pedersen@example.com,872-06-841,TRONDHEIM,Laptop stand,,349.00
+1068,henrik andersen,henrik.andersen@example.com,847-50-923,Trondheim,Desk lamp,05 Jan 2026,"2 499,50"
+1184,HENRIK JOHANSEN,HENRIK.JOHANSEN@EXAMPLE.COM,004757606238,oslo,Desk lamp,2026/09/08,900 kr
+1183,SARA LARSEN,SARA.LARSEN@EXAMPLE.COM,70170468,Stavanger,Keyboard,31/10/2026,"499,50"
+1293,NORA OLSEN,nora.olsen@gmial.com,004752347542,Ålesund,Keyboard,04-24-2026,NOK 899.50
+1065,lars karlsen,lars.karlsen@example.com,864-86-618, Trondheim ,Keyboard,07-23-2026,1299 kr
+1022,Jonas Andersen,jonas.andersen@example.com,73917427,oslo,Keyboard,08.09.2026,"349,00"
+1124,"Karlsen, Anders",anders.karlsen@example.com,50347802,Ålesund,Laptop stand,03-29-2026,"1299,90"
+1011,"Kristiansen, Maja",maja.kristiansen@example.com,004776896694,ÅLESUND,Webcam,26.03.2026,NOK 349.90
+1210,thea andersen,thea.andersen@example.com,+4789632104,Tromsø,Keyboard,15/11/2026,
+1082,Sofie Andersen,sofie.andersen@example.com,004770448326,TROMSØ,Notebook,16/09/2026,"899,50"
+1247,HENRIK OLSEN,HENRIK.OLSEN@EXAMPLE.COM,+47 834 44 369,tromsø,Notebook,30.03.2026,"899,00"
+1107,  Ola   Andersen ,ola.andersen@example.com,,Oslo,Desk lamp,30/08/2026,NOK 1299.00
+1023,SOFIE NILSEN,sofie.nilsen@example.com,004777641822,STAVANGER,Notebook,05.01.2026,199.00
+1245,  Maja   Hansen ,maja.hansen.example.com,004756236190,stavanger,Desk lamp,10.07.2026,499.90
+1246,EMMA HANSEN,emma.hansen@example.com,+4765941983, Trondheim ,Headphones,,249.90
+1058,Emma Nilsen,emma.nilsen@example.com,945-97-492,Ålesund,Keyboard,2026/10/09,199.50
+1169,Anders Karlsen,anders.karlsen@example.com,799-70-620,MOLDE,Desk lamp,23 Jul 2026,NOK 2499.50
+1212,jonas nilsen,jonas.nilsen@gmial.com,004773019498,molde,Notebook,2026-01-31,NOK 249.90
+1117,  Lars   Nilsen ,lars.nilsen@example.com,78067143,STAVANGER,Headphones,17.01.2026,"899,00"

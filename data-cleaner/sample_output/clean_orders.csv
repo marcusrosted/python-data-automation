@@ -1,0 +1,301 @@
+﻿order_id,customer_name,email,phone,city,product,order_date,amount
+1118,Kari Hansen,kari.hansen@example.com,+47 893 70 304,Tromsø,USB-C cable,2026-04-06,499.90
+1042,Maja Nilsen,maja.nilsen@gmail.com,+47 666 19 028,Ålesund,Keyboard,2026-04-12,199.90
+1115,Henrik Karlsen,henrik.karlsen@example.com,,Ålesund,Headphones,2026-08-07,249.90
+1053,Nora Larsen,nora.larsen@example.com,+47 516 64 429,Trondheim,USB-C cable,2026-10-10,199.00
+1251,Magnus Larsen,magnus.larsen@example.com,+47 630 29 550,Trondheim,Keyboard,2026-04-24,1299.90
+1253,Lars Andersen,,+47 792 96 984,Stavanger,Notebook,2026-05-31,499.00
+1221,Henrik Jensen,henrik.jensen@example.com,+47 924 41 222,Trondheim,USB-C cable,,350.00
+1095,Maja Karlsen,,+47 616 90 137,Ålesund,Headphones,2026-11-18,349.00
+1259,Anders Jensen,anders.jensen@example.com,+47 513 40 374,Stavanger,Headphones,2026-03-05,349.90
+1276,Anders Pedersen,anders.pedersen@example.com,+47 738 30 257,Molde,USB-C cable,2026-07-16,499.90
+1010,Lars Kristiansen,,+47 413 07 062,Oslo,Keyboard,2026-02-27,349.50
+1162,Sofie Hansen,sofie.hansen@example.com,+47 963 08 933,Oslo,Laptop stand,2026-02-08,2499.90
+1161,Emma Kristiansen,,+47 885 57 151,Bergen,Notebook,2026-11-25,1299.50
+1213,Nora Nilsen,nora.nilsen@example.com,+47 450 21 788,Trondheim,Keyboard,2026-10-31,899.00
+1012,Henrik Johansen,henrik.johansen@example.com,+47 566 36 664,Oslo,Webcam,2026-04-26,199.50
+1274,Thea Nilsen,thea.nilsen@gmail.com,+47 431 20 586,Tromsø,Headphones,2026-11-21,
+1069,Magnus Andersen,magnus.andersen@example.com,+47 533 69 226,Trondheim,Laptop stand,2026-07-16,2499.50
+1112,Maja Olsen,,+47 944 58 687,Oslo,Desk lamp,2026-03-11,199.90
+1038,Lars Nilsen,lars.nilsen@example.com,+47 885 98 989,Stavanger,Webcam,,2499.50
+1226,Erik Nilsen,erik.nilsen@gmail.com,+47 793 26 912,Ålesund,Webcam,2026-02-21,349.50
+1260,Ola Johansen,ola.johansen@example.com,+47 679 69 334,Tromsø,Desk lamp,2026-08-16,499.00
+1182,Sofie Olsen,sofie.olsen@example.com,+47 770 38 072,Tromsø,USB-C cable,2026-03-23,349.90
+1155,Maja Nilsen,maja.nilsen@example.com,+47 773 02 506,Molde,Desk lamp,2026-09-11,199.50
+1007,Thea Hansen,thea.hansen@example.com,+47 977 87 638,Molde,Headphones,2026-02-26,249.90
+1198,Kari Pedersen,kari.pedersen@example.com,+47 646 66 647,Stavanger,Laptop stand,2026-06-03,249.50
+1029,Erik Andersen,erik.andersen@example.com,+47 740 32 415,Bergen,Webcam,2026-06-08,1300.00
+1021,Thea Jensen,thea.jensen@example.com,+47 405 24 999,Oslo,USB-C cable,2026-10-11,350.00
+1006,Nora Andersen,nora.andersen@example.com,+47 493 70 432,Molde,USB-C cable,2026-05-07,1299.90
+1128,Jonas Olsen,,+47 945 91 574,Molde,Desk lamp,2026-06-17,899.90
+1152,Magnus Larsen,,+47 566 10 251,Oslo,Headphones,2026-08-24,349.00
+1158,Emma Hansen,emma.hansen@example.com,+47 542 14 178,Molde,Headphones,2026-04-08,1299.00
+1201,Emma Hansen,emma.hansen@example.com,+47 926 00 034,Stavanger,Desk lamp,2026-05-03,499.50
+1017,Maja Kristiansen,maja.kristiansen@example.com,+47 503 88 239,Oslo,Headphones,2026-04-08,349.00
+1084,Erik Pedersen,erik.pedersen@example.com,+47 944 76 914,Molde,Keyboard,2026-03-08,899.00
+1225,Thea Olsen,,+47 628 67 952,Ålesund,Keyboard,2026-04-01,2500.00
+1248,Henrik Andersen,henrik.andersen@example.com,,Tromsø,Headphones,2026-09-24,2499.90
+1185,Sara Karlsen,sara.karlsen@gmail.com,+47 796 05 528,Trondheim,Headphones,2026-02-13,1299.00
+1200,Emma Johansen,emma.johansen@example.com,+47 566 54 207,Ålesund,USB-C cable,2026-10-11,899.90
+1237,Sara Hansen,,+47 736 95 459,Bergen,USB-C cable,2026-10-20,899.90
+1081,Ingrid Johansen,ingrid.johansen@example.com,,Trondheim,Webcam,2026-08-16,199.00
+1222,Ola Kristiansen,ola.kristiansen@example.com,+47 755 29 599,Trondheim,Keyboard,2026-07-03,2499.90
+1291,Henrik Olsen,henrik.olsen@example.com,+47 758 00 415,Tromsø,Desk lamp,2026-04-23,249.90
+1005,Magnus Hansen,magnus.hansen@example.com,+47 553 71 155,Tromsø,USB-C cable,2026-01-17,2499.50
+1018,Kari Olsen,kari.olsen@example.com,+47 445 98 388,Bergen,Headphones,,199.90
+1015,Sofie Kristiansen,sofie.kristiansen@example.com,+47 494 07 474,Ålesund,Laptop stand,2026-08-05,249.50
+1062,Emma Hansen,emma.hansen@example.com,+47 589 81 002,Molde,Notebook,2026-06-02,2499.90
+1272,Anders Kristiansen,anders.kristiansen@gmail.com,+47 880 94 108,Trondheim,Keyboard,2026-07-06,1300.00
+1239,Henrik Hansen,henrik.hansen@gmail.com,+47 927 84 519,Stavanger,Keyboard,2026-11-16,899.90
+1228,Ola Olsen,ola.olsen@example.com,+47 804 25 619,Bergen,Webcam,2026-06-12,2499.90
+1170,Maja Nilsen,maja.nilsen@gmail.com,+47 457 50 834,Tromsø,Desk lamp,2026-11-13,
+1287,Sofie Jensen,sofie.jensen@example.com,+47 699 00 817,Bergen,Headphones,,199.50
+1026,Lars Andersen,lars.andersen@example.com,+47 950 65 264,Ålesund,Desk lamp,2026-04-27,249.00
+1238,Maja Nilsen,maja.nilsen@example.com,+47 535 50 573,Oslo,Headphones,2026-11-18,249.90
+1091,Sofie Pedersen,sofie.pedersen@example.com,+47 448 36 904,Ålesund,Headphones,2026-07-23,2499.90
+1057,Sara Andersen,sara.andersen@example.com,+47 521 79 530,Trondheim,Webcam,2026-10-27,499.90
+1232,Sara Kristiansen,sara.kristiansen@example.com,+47 872 78 506,Oslo,USB-C cable,2026-01-16,499.90
+1234,Henrik Larsen,henrik.larsen@example.com,+47 465 08 680,Trondheim,Notebook,2026-01-14,249.00
+1063,Henrik Pedersen,henrik.pedersen@example.com,+47 983 57 981,Oslo,Webcam,2026-04-07,1299.00
+1113,Thea Larsen,thea.larsen@example.com,+47 592 00 577,Molde,Notebook,2026-07-02,2499.00
+1040,Sofie Hansen,sofie.hansen@example.com,+47 634 85 441,Ålesund,Headphones,2026-04-25,1299.00
+1188,Jonas Jensen,jonas.jensen@example.com,+47 593 72 336,Stavanger,Headphones,2026-03-28,2500.00
+1125,Thea Karlsen,thea.karlsen@example.com,+47 679 56 665,Molde,Keyboard,2026-11-13,1299.00
+1171,Emma Kristiansen,,+47 641 53 654,Stavanger,Laptop stand,,199.00
+1172,Anders Karlsen,anders.karlsen@example.com,+47 926 42 791,Tromsø,USB-C cable,2026-06-16,2499.50
+1270,Thea Karlsen,thea.karlsen@example.com,+47 700 71 387,Oslo,Notebook,,2499.50
+1003,Magnus Karlsen,,+47 994 21 660,Oslo,Keyboard,2026-07-05,899.00
+1146,Lars Karlsen,lars.karlsen@example.com,+47 548 20 941,Molde,Notebook,2026-04-23,249.50
+1266,Kari Olsen,kari.olsen@example.com,+47 867 19 169,Tromsø,USB-C cable,2026-01-31,2499.00
+1079,Nora Hansen,,,Tromsø,Headphones,2026-05-02,900.00
+1031,Maja Johansen,maja.johansen@example.com,+47 590 44 583,Tromsø,USB-C cable,2026-09-21,
+1061,Sofie Andersen,sofie.andersen@example.com,+47 678 83 084,Stavanger,Keyboard,2026-09-05,499.00
+1216,Sofie Hansen,sofie.hansen@example.com,+47 854 45 007,Tromsø,USB-C cable,2026-06-03,349.00
+1032,Jonas Kristiansen,jonas.kristiansen@example.com,+47 810 21 901,Molde,USB-C cable,2026-02-07,499.50
+1106,Sara Hansen,sara.hansen@example.com,+47 678 43 260,Bergen,Desk lamp,2026-01-28,499.90
+1249,Henrik Johansen,henrik.johansen@example.com,+47 625 67 613,Bergen,Headphones,2026-05-22,1299.50
+1217,Kari Hansen,kari.hansen@example.com,+47 441 38 548,Stavanger,Desk lamp,2026-04-24,
+1191,Emma Karlsen,emma.karlsen@example.com,+47 761 56 145,Tromsø,USB-C cable,2026-03-28,350.00
+1127,Thea Pedersen,thea.pedersen@example.com,+47 745 59 731,Bergen,Laptop stand,2026-10-15,199.50
+1151,Nora Pedersen,nora.pedersen@gmail.com,+47 479 61 337,Ålesund,Desk lamp,2026-04-02,899.50
+1165,Erik Larsen,erik.larsen@gmail.com,+47 601 30 957,Molde,Webcam,,1299.90
+1279,Kari Hansen,kari.hansen@example.com,+47 655 59 774,Trondheim,USB-C cable,2026-03-16,199.90
+1100,Emma Jensen,emma.jensen@example.com,+47 652 78 520,Oslo,Headphones,2026-11-26,2499.50
+1187,Henrik Olsen,henrik.olsen@example.com,+47 530 94 851,Molde,Laptop stand,2026-07-16,900.00
+1173,Nora Andersen,,+47 602 08 577,Molde,Desk lamp,2026-05-18,499.00
+1183,Sara Larsen,sara.larsen@example.com,+47 701 70 468,Stavanger,Keyboard,2026-10-31,499.50
+1148,Magnus Jensen,magnus.jensen@example.com,+47 696 51 417,Ålesund,Notebook,2026-03-01,1299.00
+1033,Thea Nilsen,thea.nilsen@example.com,+47 546 86 180,Molde,Keyboard,2026-04-01,2499.90
+1121,Nora Karlsen,nora.karlsen@example.com,+47 993 40 774,Molde,Keyboard,2026-02-14,199.50
+1131,Magnus Karlsen,magnus.karlsen@example.com,+47 856 60 779,Stavanger,Keyboard,2026-11-09,199.00
+1134,Maja Karlsen,maja.karlsen@example.com,+47 787 64 388,Ålesund,USB-C cable,2026-04-27,1299.00
+1195,Ola Johansen,ola.johansen@example.com,,Molde,Webcam,2026-08-24,199.00
+1024,Sara Pedersen,sara.pedersen@example.com,+47 540 97 997,Stavanger,USB-C cable,2026-05-08,1299.00
+1077,Jonas Johansen,jonas.johansen@example.com,+47 969 10 543,Oslo,USB-C cable,2026-08-21,199.90
+1074,Henrik Hansen,henrik.hansen@example.com,+47 815 77 086,Tromsø,Webcam,2026-10-15,349.90
+1233,Emma Andersen,emma.andersen@example.com,+47 599 58 219,Oslo,Laptop stand,2026-05-02,199.00
+1136,Sofie Nilsen,sofie.nilsen@example.com,+47 610 55 580,Stavanger,USB-C cable,2026-03-30,499.90
+1071,Emma Kristiansen,emma.kristiansen@gmail.com,+47 422 39 055,Bergen,USB-C cable,2026-10-24,350.00
+1199,Maja Olsen,maja.olsen@gmail.com,+47 676 29 383,Stavanger,Desk lamp,2026-11-12,1299.50
+1036,Ingrid Nilsen,ingrid.nilsen@example.com,+47 622 05 074,Tromsø,Keyboard,2026-10-05,499.50
+1186,Ingrid Olsen,ingrid.olsen@example.com,+47 726 59 885,Bergen,Keyboard,2026-11-22,899.90
+1119,Jonas Johansen,jonas.johansen@example.com,+47 491 08 579,Tromsø,Webcam,2026-02-07,499.00
+1129,Henrik Larsen,henrik.larsen@example.com,+47 544 38 097,Trondheim,Laptop stand,2026-10-26,349.00
+1297,Maja Karlsen,maja.karlsen@example.com,+47 455 01 161,Tromsø,Laptop stand,2026-05-24,2499.00
+1236,Thea Jensen,thea.jensen@example.com,+47 677 82 173,Stavanger,Headphones,2026-10-29,249.90
+1255,Lars Olsen,lars.olsen@example.com,+47 610 32 862,Stavanger,Notebook,2026-11-21,199.00
+1192,Magnus Olsen,magnus.olsen@example.com,+47 870 71 937,Molde,Headphones,2026-03-09,249.00
+1163,Maja Karlsen,maja.karlsen@example.com,,Stavanger,Headphones,2026-09-07,199.00
+1116,Kari Nilsen,kari.nilsen@example.com,+47 643 81 397,Tromsø,Laptop stand,2026-09-20,2500.00
+1050,Maja Kristiansen,maja.kristiansen@example.com,+47 468 84 540,Trondheim,Laptop stand,2026-01-07,899.50
+1280,Ola Pedersen,ola.pedersen@example.com,+47 946 28 374,Molde,Headphones,2026-08-20,199.90
+1235,Ingrid Olsen,,+47 648 98 765,Bergen,Headphones,2026-07-15,349.00
+1299,Nora Kristiansen,nora.kristiansen@example.com,+47 736 29 806,Tromsø,Keyboard,2026-09-19,199.50
+1154,Jonas Karlsen,jonas.karlsen@example.com,+47 614 01 264,Bergen,Desk lamp,2026-10-23,899.90
+1168,Maja Jensen,maja.jensen@example.com,+47 622 62 012,Stavanger,Laptop stand,2026-07-16,2500.00
+1250,Ingrid Pedersen,ingrid.pedersen@example.com,+47 856 84 745,Molde,Webcam,,1299.00
+1140,Erik Kristiansen,erik.kristiansen@example.com,+47 467 47 454,Molde,Keyboard,2026-03-12,199.90
+1256,Maja Nilsen,,+47 670 71 278,Oslo,Keyboard,2026-08-08,
+1083,Ingrid Nilsen,ingrid.nilsen@example.com,+47 889 63 466,Tromsø,Laptop stand,2026-02-18,349.50
+1204,Anders Johansen,anders.johansen@example.com,+47 608 15 122,Molde,Headphones,2026-08-12,1299.00
+1046,Erik Andersen,erik.andersen@example.com,+47 772 98 504,Ålesund,Webcam,2026-01-06,899.00
+1004,Nora Pedersen,nora.pedersen@example.com,+47 638 41 813,Bergen,Notebook,2026-04-18,1300.00
+1159,Maja Pedersen,maja.pedersen@example.com,+47 606 97 869,Ålesund,USB-C cable,2026-05-14,349.90
+1292,Sofie Jensen,sofie.jensen@example.com,+47 494 87 439,Trondheim,Webcam,2026-03-05,199.00
+1224,Jonas Kristiansen,jonas.kristiansen@gmail.com,+47 763 81 366,Oslo,Notebook,,249.50
+1271,Thea Karlsen,thea.karlsen@example.com,+47 815 44 826,Trondheim,Keyboard,2026-11-23,349.90
+1265,Anders Andersen,anders.andersen@gmail.com,+47 989 53 495,Trondheim,Webcam,2026-02-17,349.50
+1138,Magnus Pedersen,magnus.pedersen@example.com,+47 918 79 468,Tromsø,Webcam,2026-03-16,349.00
+1051,Maja Hansen,maja.hansen@gmail.com,+47 501 82 227,Ålesund,Headphones,2026-03-18,2499.90
+1002,Jonas Pedersen,jonas.pedersen@example.com,+47 468 59 215,Tromsø,Headphones,2026-02-17,499.00
+1286,Henrik Larsen,henrik.larsen@example.com,+47 831 01 631,Molde,Headphones,2026-11-11,899.00
+1126,Erik Hansen,erik.hansen@example.com,+47 506 08 599,Ålesund,Webcam,2026-08-14,499.50
+1044,Nora Jensen,nora.jensen@example.com,+47 836 51 458,Trondheim,Keyboard,2026-05-19,899.90
+1014,Maja Nilsen,maja.nilsen@example.com,+47 637 76 507,Oslo,Webcam,2026-08-05,499.50
+1284,Henrik Karlsen,henrik.karlsen@example.com,+47 769 20 624,Oslo,USB-C cable,2026-07-03,200.00
+1296,Jonas Larsen,jonas.larsen@gmail.com,+47 877 94 874,Molde,Desk lamp,2026-11-25,499.50
+1160,Erik Olsen,erik.olsen@example.com,+47 410 88 499,Trondheim,Notebook,2026-05-14,900.00
+1098,Henrik Jensen,henrik.jensen@example.com,+47 750 81 026,Tromsø,Laptop stand,2026-11-09,249.50
+1294,Kari Andersen,kari.andersen@example.com,+47 850 76 034,Trondheim,Webcam,2026-02-04,349.00
+1020,Kari Johansen,kari.johansen@example.com,+47 760 80 034,Trondheim,USB-C cable,2026-04-20,899.50
+1177,Maja Andersen,maja.andersen@example.com,+47 562 41 765,Molde,Notebook,2026-05-10,1299.00
+1056,Anders Andersen,anders.andersen@example.com,,Ålesund,Headphones,2026-02-16,249.90
+1273,Erik Johansen,erik.johansen@gmail.com,+47 430 72 116,Oslo,USB-C cable,2026-03-26,499.00
+1016,Sara Larsen,sara.larsen@example.com,+47 511 60 949,Molde,Notebook,2026-07-28,499.50
+1111,Lars Larsen,lars.larsen@gmail.com,+47 891 86 839,Ålesund,Keyboard,2026-11-18,199.90
+1120,Magnus Olsen,magnus.olsen@example.com,+47 877 68 700,Bergen,Laptop stand,2026-11-23,249.50
+1037,Lars Andersen,lars.andersen@example.com,+47 905 64 859,Bergen,USB-C cable,2026-07-19,
+1023,Sofie Nilsen,sofie.nilsen@example.com,+47 776 41 822,Stavanger,Notebook,2026-01-05,199.00
+1206,Thea Hansen,thea.hansen@example.com,+47 624 82 209,Molde,Headphones,2026-08-08,349.90
+1099,Sofie Nilsen,sofie.nilsen@example.com,+47 590 68 780,Tromsø,Desk lamp,2026-05-10,1299.90
+1164,Thea Olsen,thea.olsen@example.com,+47 471 81 750,Trondheim,Laptop stand,2026-02-19,899.00
+1013,Magnus Pedersen,magnus.pedersen@example.com,+47 447 55 156,Stavanger,USB-C cable,2026-09-21,249.50
+1157,Kari Jensen,kari.jensen@example.com,+47 886 26 056,Bergen,Webcam,2026-04-08,200.00
+1086,Anders Larsen,anders.larsen@example.com,+47 941 71 709,Stavanger,Laptop stand,2026-08-08,2500.00
+1102,Sara Karlsen,,+47 487 94 552,Ålesund,Webcam,2026-11-02,499.00
+1130,Erik Pedersen,,+47 912 61 559,Stavanger,Laptop stand,2026-07-26,349.00
+1054,Kari Larsen,kari.larsen@example.com,+47 577 53 960,Trondheim,Laptop stand,2026-11-17,899.90
+1230,Erik Nilsen,erik.nilsen@example.com,+47 511 62 783,Ålesund,Webcam,2026-07-31,499.50
+1041,Anders Larsen,anders.larsen@example.com,+47 712 07 902,Ålesund,Desk lamp,2026-05-12,2499.50
+1114,Lars Jensen,lars.jensen@example.com,+47 578 99 322,Stavanger,Desk lamp,2026-02-12,1300.00
+1268,Kari Nilsen,,+47 844 06 825,Oslo,Webcam,2026-05-08,499.50
+1208,Nora Hansen,nora.hansen@example.com,+47 771 02 127,Ålesund,Headphones,2026-08-03,249.50
+1277,Magnus Pedersen,magnus.pedersen@example.com,+47 877 73 079,Tromsø,Webcam,2026-10-11,1299.00
+1184,Henrik Johansen,henrik.johansen@example.com,+47 576 06 238,Oslo,Desk lamp,2026-09-08,900.00
+1088,Emma Pedersen,,+47 921 32 555,Tromsø,Desk lamp,2026-10-18,899.00
+1285,Jonas Larsen,jonas.larsen@example.com,+47 845 15 623,Molde,Keyboard,2026-06-19,350.00
+1078,Jonas Karlsen,,+47 544 92 249,Bergen,Desk lamp,2026-04-30,349.00
+1275,Erik Hansen,erik.hansen@example.com,+47 771 26 390,Tromsø,USB-C cable,2026-08-10,2499.90
+1179,Thea Nilsen,thea.nilsen@example.com,+47 471 09 818,Tromsø,USB-C cable,2026-01-06,199.50
+1180,Erik Jensen,erik.jensen@example.com,+47 501 16 321,Oslo,Desk lamp,2026-06-26,199.50
+1143,Maja Andersen,maja.andersen@example.com,+47 882 24 307,Bergen,Keyboard,2026-04-06,199.90
+1252,Henrik Olsen,henrik.olsen@example.com,+47 897 22 225,Bergen,USB-C cable,2026-05-13,1300.00
+1045,Jonas Kristiansen,,+47 782 41 962,Molde,Desk lamp,2026-11-09,1299.50
+1263,Magnus Karlsen,,+47 848 97 301,Tromsø,Notebook,2026-09-10,249.00
+1142,Emma Karlsen,emma.karlsen@example.com,+47 804 52 080,Bergen,Notebook,2026-02-24,349.50
+1141,Sara Johansen,sara.johansen@example.com,+47 837 75 026,Oslo,Keyboard,2026-10-21,249.90
+1105,Erik Jensen,erik.jensen@example.com,+47 971 20 786,Ålesund,Laptop stand,2026-03-05,349.00
+1203,Thea Nilsen,thea.nilsen@example.com,+47 684 25 652,Trondheim,Headphones,2026-07-25,199.90
+1101,Lars Kristiansen,lars.kristiansen@example.com,+47 528 85 253,Ålesund,Keyboard,2026-04-26,249.00
+1174,Anders Karlsen,,+47 531 23 019,Molde,Notebook,2026-08-23,199.00
+1070,Magnus Hansen,magnus.hansen@example.com,+47 806 95 250,Stavanger,Webcam,2026-09-12,2499.50
+1156,Emma Olsen,emma.olsen@example.com,+47 940 74 722,Molde,Desk lamp,2026-08-26,200.00
+1283,Sofie Andersen,sofie.andersen@example.com,+47 487 28 617,Oslo,Desk lamp,2026-03-24,900.00
+1144,Lars Johansen,lars.johansen@example.com,+47 668 99 463,Molde,Notebook,2026-02-18,249.00
+1290,Kari Karlsen,kari.karlsen@example.com,+47 430 54 584,Oslo,Keyboard,2026-02-07,349.90
+1137,Emma Andersen,emma.andersen@example.com,+47 873 05 101,Trondheim,Headphones,2026-04-17,1299.90
+1282,Thea Karlsen,thea.karlsen@example.com,+47 766 82 720,Bergen,Webcam,2026-11-05,250.00
+1064,Henrik Hansen,henrik.hansen@example.com,+47 484 72 243,Molde,Webcam,2026-09-15,900.00
+1149,Sofie Kristiansen,sofie.kristiansen@example.com,,Bergen,Laptop stand,2026-06-07,1299.00
+1166,Magnus Nilsen,magnus.nilsen@example.com,+47 832 78 992,Molde,Laptop stand,2026-06-19,899.00
+1247,Henrik Olsen,henrik.olsen@example.com,+47 834 44 369,Tromsø,Notebook,2026-03-30,899.00
+1039,Magnus Kristiansen,magnus.kristiansen@example.com,+47 521 95 628,Trondheim,Desk lamp,2026-01-26,
+1027,Lars Hansen,,+47 477 40 453,Tromsø,Notebook,2026-05-14,249.90
+1298,Ingrid Karlsen,ingrid.karlsen@example.com,+47 542 78 127,Trondheim,USB-C cable,2026-01-19,900.00
+1218,Kari Larsen,kari.larsen@example.com,+47 833 51 446,Oslo,Notebook,2026-08-16,2499.00
+1080,Sofie Karlsen,,+47 473 18 490,Trondheim,Webcam,2026-08-20,899.00
+1176,Jonas Karlsen,jonas.karlsen@example.com,+47 766 16 548,Molde,Keyboard,2026-04-03,1299.90
+1052,Ingrid Kristiansen,ingrid.kristiansen@example.com,+47 697 10 503,Tromsø,Keyboard,2026-06-02,2499.90
+1167,Maja Hansen,,+47 520 36 276,Oslo,USB-C cable,2026-06-11,199.00
+1096,Henrik Hansen,henrik.hansen@example.com,+47 438 17 826,Stavanger,Headphones,2026-07-08,2499.50
+1211,Ingrid Hansen,ingrid.hansen@example.com,,Tromsø,Keyboard,2026-10-05,349.90
+1209,Nora Larsen,nora.larsen@example.com,+47 939 78 210,Trondheim,Headphones,2026-09-22,199.50
+1030,Ingrid Jensen,ingrid.jensen@example.com,+47 959 50 349,Molde,Notebook,2026-01-01,349.50
+1254,Sofie Andersen,sofie.andersen@example.com,+47 677 23 158,Molde,Desk lamp,2026-01-28,2499.00
+1231,Thea Hansen,,+47 597 90 982,Bergen,Headphones,2026-01-11,349.50
+1215,Emma Johansen,emma.johansen@example.com,+47 460 68 043,Bergen,USB-C cable,2026-03-22,2499.90
+1242,Emma Andersen,emma.andersen@example.com,+47 965 62 475,Tromsø,Keyboard,2026-09-09,2499.90
+1190,Thea Larsen,thea.larsen@example.com,+47 540 84 685,Ålesund,Keyboard,2026-10-29,1299.50
+1181,Henrik Pedersen,henrik.pedersen@example.com,+47 719 54 726,Oslo,Webcam,2026-02-19,499.90
+1001,Sofie Karlsen,sofie.karlsen@example.com,+47 417 80 798,Ålesund,Keyboard,2026-10-15,249.90
+1048,Emma Andersen,emma.andersen@example.com,+47 568 71 415,Bergen,Webcam,2026-04-29,199.90
+1227,Thea Pedersen,thea.pedersen@example.com,+47 549 81 195,Bergen,Webcam,2026-10-29,2499.00
+1104,Thea Andersen,thea.andersen@example.com,+47 922 19 020,Bergen,Laptop stand,2026-07-15,899.90
+1139,Sara Jensen,sara.jensen@example.com,+47 867 19 265,Tromsø,USB-C cable,2026-05-20,249.00
+1153,Kari Karlsen,kari.karlsen@example.com,,Molde,Headphones,2026-08-17,900.00
+1072,Magnus Olsen,magnus.olsen@example.com,+47 572 44 970,Bergen,Keyboard,2026-09-04,2499.50
+1219,Henrik Hansen,henrik.hansen@example.com,+47 656 84 537,Bergen,Headphones,2026-08-07,249.50
+1059,Jonas Jensen,jonas.jensen@example.com,+47 642 78 601,Bergen,Notebook,2026-11-15,2499.50
+1289,Thea Andersen,thea.andersen@example.com,+47 774 52 397,Molde,Laptop stand,2026-02-06,899.00
+1122,Henrik Kristiansen,henrik.kristiansen@example.com,+47 856 41 341,Molde,Keyboard,2026-09-22,349.00
+1189,Sofie Hansen,sofie.hansen@gmail.com,+47 910 03 013,Trondheim,Notebook,2026-08-14,899.00
+1034,Lars Kristiansen,lars.kristiansen@example.com,+47 811 14 401,Molde,Keyboard,2026-09-16,499.90
+1108,Sofie Nilsen,,+47 474 61 623,Molde,Laptop stand,2026-05-28,249.50
+1025,Nora Pedersen,nora.pedersen@example.com,+47 925 05 068,Molde,Keyboard,2026-07-30,2499.90
+1147,Magnus Johansen,,+47 752 66 154,Ålesund,Headphones,2026-08-17,900.00
+1269,Magnus Olsen,magnus.olsen@example.com,,Bergen,Webcam,2026-09-09,349.00
+1194,Ingrid Larsen,ingrid.larsen@example.com,+47 688 32 860,Bergen,Keyboard,2026-04-19,499.50
+1278,Erik Johansen,erik.johansen@example.com,+47 910 54 747,Tromsø,Desk lamp,2026-06-30,899.50
+1244,Sara Karlsen,sara.karlsen@example.com,+47 419 42 678,Tromsø,Desk lamp,2026-03-30,249.00
+1150,Ola Johansen,ola.johansen@example.com,+47 716 80 162,Trondheim,Notebook,2026-01-17,349.50
+1089,Ingrid Andersen,ingrid.andersen@gmail.com,+47 544 66 588,Molde,Webcam,2026-09-20,199.50
+1097,Henrik Karlsen,henrik.karlsen@example.com,+47 837 44 071,Oslo,Webcam,2026-04-07,349.90
+1196,Kari Pedersen,,+47 568 03 340,Molde,Webcam,2026-02-12,349.90
+1202,Ingrid Pedersen,,,Trondheim,Laptop stand,2026-03-30,2499.50
+1123,Nora Olsen,nora.olsen@example.com,+47 616 53 396,Trondheim,Webcam,2026-04-26,349.90
+1205,Erik Hansen,erik.hansen@example.com,+47 509 94 621,Trondheim,Webcam,2026-09-12,349.90
+1240,Thea Johansen,thea.johansen@example.com,+47 927 30 496,Stavanger,Notebook,,2499.90
+1109,Maja Jensen,maja.jensen@example.com,+47 785 90 781,Stavanger,USB-C cable,2026-05-04,1299.00
+1281,Sara Nilsen,sara.nilsen@example.com,,Tromsø,USB-C cable,2026-08-02,2500.00
+1178,Erik Jensen,erik.jensen@example.com,+47 798 50 581,Oslo,Webcam,2026-11-23,199.00
+1223,Anders Nilsen,anders.nilsen@example.com,+47 638 10 535,Stavanger,Webcam,2026-03-30,249.00
+1094,Jonas Johansen,,+47 498 27 705,Bergen,Notebook,2026-05-12,249.00
+1133,Anders Pedersen,anders.pedersen@example.com,+47 740 45 332,Trondheim,Notebook,2026-09-18,900.00
+1220,Ingrid Jensen,ingrid.jensen@gmail.com,+47 721 47 221,Bergen,Keyboard,,200.00
+1000,Maja Johansen,maja.johansen@example.com,+47 416 78 443,Oslo,Notebook,,249.00
+1066,Jonas Johansen,jonas.johansen@example.com,+47 691 23 332,Oslo,Keyboard,2026-02-20,2499.90
+1295,Sara Larsen,sara.larsen@example.com,+47 613 26 253,Stavanger,Desk lamp,2026-09-06,500.00
+1047,Kari Andersen,kari.andersen@example.com,+47 548 71 082,Stavanger,Notebook,2026-07-27,1299.00
+1060,Thea Larsen,thea.larsen@example.com,+47 876 32 719,Molde,Webcam,2026-03-23,350.00
+1257,Ola Larsen,ola.larsen@example.com,+47 551 84 434,Oslo,Desk lamp,2026-06-26,349.00
+1019,Anders Jensen,anders.jensen@example.com,+47 612 31 220,Molde,Keyboard,2026-05-14,249.90
+1243,Maja Johansen,maja.johansen@example.com,+47 526 12 150,Stavanger,Laptop stand,2026-08-15,249.50
+1090,Ola Hansen,ola.hansen@example.com,+47 537 18 603,Tromsø,USB-C cable,2026-06-04,249.00
+1049,Anders Andersen,,,Stavanger,Desk lamp,2026-04-10,349.00
+1076,Anders Nilsen,anders.nilsen@example.com,+47 587 73 043,Oslo,Headphones,2026-01-17,1300.00
+1214,Jonas Johansen,,+47 536 03 814,Trondheim,Laptop stand,2026-03-11,2499.90
+1258,Sofie Pedersen,sofie.pedersen@example.com,+47 691 02 780,Oslo,USB-C cable,2026-03-10,349.50
+1267,Henrik Kristiansen,henrik.kristiansen@example.com,+47 475 79 105,Ålesund,Webcam,2026-07-30,499.00
+1103,Henrik Karlsen,henrik.karlsen@example.com,+47 591 21 189,Ålesund,Desk lamp,2026-08-18,249.90
+1008,Magnus Hansen,magnus.hansen@example.com,+47 856 53 046,Molde,Notebook,,1300.00
+1055,Sara Andersen,sara.andersen@example.com,+47 694 71 089,Stavanger,Notebook,2026-03-05,500.00
+1067,Jonas Jensen,,+47 676 52 324,Stavanger,Notebook,2026-10-17,1299.00
+1197,Anders Larsen,anders.larsen@example.com,+47 748 59 313,Tromsø,Notebook,2026-08-16,199.00
+1193,Maja Johansen,maja.johansen@example.com,+47 670 34 857,Oslo,Webcam,2026-09-21,1299.50
+1035,Henrik Larsen,henrik.larsen@example.com,+47 584 27 922,Oslo,USB-C cable,2026-08-14,199.90
+1175,Anders Larsen,anders.larsen@example.com,+47 721 45 799,Stavanger,Desk lamp,2026-06-10,249.50
+1135,Jonas Hansen,jonas.hansen@example.com,+47 695 97 597,Molde,Webcam,2026-06-10,499.00
+1261,Anders Karlsen,anders.karlsen@example.com,+47 870 24 949,Ålesund,Notebook,2026-03-12,499.00
+1093,Kari Nilsen,kari.nilsen@example.com,+47 984 19 904,Tromsø,Headphones,2026-06-08,1299.50
+1073,Lars Johansen,lars.johansen@gmail.com,+47 930 61 768,Stavanger,Keyboard,2026-07-22,199.50
+1087,Ola Olsen,,+47 983 75 498,Oslo,USB-C cable,2026-03-15,900.00
+1241,Anders Karlsen,anders.karlsen@example.com,,Molde,Desk lamp,,200.00
+1229,Maja Johansen,,+47 951 40 790,Trondheim,Keyboard,2026-11-24,1299.50
+1110,Kari Jensen,,+47 765 12 722,Tromsø,Desk lamp,2026-09-17,2499.90
+1043,Maja Pedersen,maja.pedersen@example.com,+47 446 27 608,Molde,Webcam,2026-09-17,1299.50
+1145,Ola Andersen,ola.andersen@example.com,+47 838 67 948,Molde,Webcam,2026-07-04,1299.00
+1009,Sofie Olsen,sofie.olsen@example.com,+47 740 69 940,Bergen,Keyboard,2026-02-24,2499.90
+1288,Magnus Nilsen,magnus.nilsen@example.com,+47 960 80 534,Oslo,Webcam,2026-02-23,249.90
+1207,Lars Olsen,lars.olsen@example.com,+47 571 20 550,Ålesund,USB-C cable,2026-02-22,899.90
+1264,Kari Olsen,kari.olsen@example.com,+47 986 62 572,Oslo,Laptop stand,2026-01-21,2499.50
+1092,Emma Johansen,emma.johansen@example.com,+47 671 81 258,Oslo,Keyboard,2026-01-11,349.00
+1132,Ola Hansen,ola.hansen@example.com,+47 426 11 472,Bergen,Headphones,2026-03-12,1300.00
+1085,Emma Karlsen,emma.karlsen@example.com,+47 609 68 090,Ålesund,Desk lamp,2026-06-30,200.00
+1028,Jonas Andersen,jonas.andersen@example.com,+47 429 78 729,Trondheim,Laptop stand,2026-08-12,199.90
+1075,Emma Kristiansen,emma.kristiansen@example.com,+47 477 92 713,Molde,Webcam,2026-02-19,249.90
+1262,Jonas Pedersen,jonas.pedersen@example.com,+47 872 06 841,Trondheim,Laptop stand,,349.00
+1068,Henrik Andersen,henrik.andersen@example.com,+47 847 50 923,Trondheim,Desk lamp,2026-01-05,2499.50
+1293,Nora Olsen,nora.olsen@gmail.com,+47 523 47 542,Ålesund,Keyboard,2026-04-24,899.50
+1065,Lars Karlsen,lars.karlsen@example.com,+47 864 86 618,Trondheim,Keyboard,2026-07-23,1299.00
+1022,Jonas Andersen,jonas.andersen@example.com,+47 739 17 427,Oslo,Keyboard,2026-09-08,349.00
+1124,Anders Karlsen,anders.karlsen@example.com,+47 503 47 802,Ålesund,Laptop stand,2026-03-29,1299.90
+1011,Maja Kristiansen,maja.kristiansen@example.com,+47 768 96 694,Ålesund,Webcam,2026-03-26,349.90
+1210,Thea Andersen,thea.andersen@example.com,+47 896 32 104,Tromsø,Keyboard,2026-11-15,
+1082,Sofie Andersen,sofie.andersen@example.com,+47 704 48 326,Tromsø,Notebook,2026-09-16,899.50
+1107,Ola Andersen,ola.andersen@example.com,,Oslo,Desk lamp,2026-08-30,1299.00
+1245,Maja Hansen,,+47 562 36 190,Stavanger,Desk lamp,2026-07-10,499.90
+1246,Emma Hansen,emma.hansen@example.com,+47 659 41 983,Trondheim,Headphones,,249.90
+1058,Emma Nilsen,emma.nilsen@example.com,+47 945 97 492,Ålesund,Keyboard,2026-10-09,199.50
+1169,Anders Karlsen,anders.karlsen@example.com,+47 799 70 620,Molde,Desk lamp,2026-07-23,2499.50
+1212,Jonas Nilsen,jonas.nilsen@gmail.com,+47 730 19 498,Molde,Notebook,2026-01-31,249.90
+1117,Lars Nilsen,lars.nilsen@example.com,+47 780 67 143,Stavanger,Headphones,2026-01-17,899.00

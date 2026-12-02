@@ -1,0 +1,80 @@
+﻿order_id,field,original_value,problem
+1115,phone,,missing
+1253,email,,missing
+1221,order_date,,missing
+1095,email,,missing
+1010,email,,missing
+1161,email,emma.kristiansen.example.com,invalid format
+1274,amount,,missing
+1112,email,,missing
+1038,order_date,,missing
+1128,email,jonas.olsen.example.com,invalid format
+1152,email,magnus.larsen.example.com,invalid format
+1225,email,,missing
+1248,phone,,missing
+1237,email,sara.hansen.example.com,invalid format
+1081,phone,,missing
+1018,order_date,,missing
+1170,amount,,missing
+1287,order_date,,missing
+1171,email,emma.kristiansen.example.com,invalid format
+1171,order_date,,missing
+1270,order_date,,missing
+1003,email,,missing
+1079,email,nora.hansen.example.com,invalid format
+1079,phone,,missing
+1031,amount,,missing
+1217,amount,,missing
+1165,order_date,,missing
+1173,email,nora.andersen.example.com,invalid format
+1195,phone,,missing
+1163,phone,,missing
+1235,email,,missing
+1250,order_date,,missing
+1256,email,,missing
+1256,amount,,missing
+1224,order_date,,missing
+1056,phone,,missing
+1037,amount,,missing
+1102,email,sara.karlsen.example.com,invalid format
+1130,email,,missing
+1268,email,kari.nilsen.example.com,invalid format
+1088,email,emma.pedersen.example.com,invalid format
+1078,email,,missing
+1045,email,,missing
+1263,email,,missing
+1174,email,,missing
+1149,phone,,missing
+1039,amount,,missing
+1027,email,,missing
+1080,email,,missing
+1167,email,maja.hansen.example.com,invalid format
+1211,phone,,missing
+1231,email,,missing
+1153,phone,,missing
+1108,email,,missing
+1147,email,,missing
+1269,phone,,missing
+1196,email,,missing
+1202,email,,missing
+1202,phone,,missing
+1240,order_date,,missing
+1281,phone,,missing
+1094,email,jonas.johansen.example.com,invalid format
+1220,order_date,,missing
+1000,order_date,,missing
+1049,email,anders.andersen.example.com,invalid format
+1049,phone,,missing
+1214,email,jonas.johansen.example.com,invalid format
+1008,order_date,,missing
+1067,email,jonas.jensen.example.com,invalid format
+1087,email,,missing
+1241,phone,,missing
+1241,order_date,,missing
+1229,email,,missing
+1110,email,,missing
+1262,order_date,,missing
+1210,amount,,missing
+1107,phone,,missing
+1245,email,maja.hansen.example.com,invalid format
+1246,order_date,,missing
